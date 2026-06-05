@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #0b1220;
+  color: white;
+}
+
+/* MAIN LAYOUT */
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 280px;
+  background: #0f172a;
+  border-right: 1px solid #1e293b;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile {
+  padding: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  border-bottom: 1px solid #1e293b;
+}
+
+.chat-list {
+  padding: 10px;
+}
+
+.chat-item {
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  background: #111827;
+  cursor: pointer;
+}
+
+.chat-item.active {
+  background: #1f2937;
+}
+
+/* CHAT AREA */
+.chat-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.header {
+  padding: 15px;
+  background: #0f172a;
+  border-bottom: 1px solid #1e293b;
+  display: flex;
+  justify-content: space-between;
+}
+
+.status {
+  color: #22c55e;
+  font-size: 12px;
+}
+
+/* MESSAGES */
+.messages {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* MESSAGE BUBBLES */
+.msg {
+  max-width: 60%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* USER MESSAGE */
+.you {
+  align-self: flex-end;
+  background: #22c55e;
+  color: black;
+}
+
+/* AI MESSAGE */
+.ai {
+  align-self: flex-start;
+  background: #1f2937;
+}
+
+/* INPUT */
+.input-box {
+  display: flex;
+  padding: 15px;
+  border-top: 1px solid #1e293b;
+  background: #0f172a;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #111827;
+  color: white;
+  outline: none;
+}
+
+.input-box button {
+  margin-left: 10px;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #22c55e;
+  cursor: pointer;
+}
+.msg {
+  white-space: pre-line;
+}
+
+.typing {
+  align-self: flex-start;
+  background: #1f2937;
+  color: #9ca3af;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-style: italic;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0.4;
+  }
+}
